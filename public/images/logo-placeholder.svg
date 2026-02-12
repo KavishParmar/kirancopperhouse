@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="420" height="120" viewBox="0 0 420 120">
+  <rect width="420" height="120" fill="#ffffff" />
+  <rect x="12" y="12" width="96" height="96" rx="16" fill="#2563EB" opacity="0.1" />
+  <rect x="28" y="28" width="64" height="64" rx="12" fill="#FF6B35" opacity="0.2" />
+  <text x="130" y="60" fill="#1F2937" font-family="Arial" font-size="20" font-weight="700">Kiran Copper House</text>
+  <text x="130" y="84" fill="#6B7280" font-family="Arial" font-size="12">Mobile & Accessories</text>
+</svg>
